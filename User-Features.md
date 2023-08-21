@@ -1,4 +1,4 @@
-    -
+
 ## USER
 * User can Sign-Up
 * User can Log-in
